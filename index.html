@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameEngines Corp | Soluciones y Motores Gráficos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#" id="brand-home">
+                    <i class="fa-solid fa-gamepad me-2"></i>GameEnginesCorp
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav ms-auto" id="nav-links">
+                        <li class="nav-item"><a class="nav-link active" href="#" data-page="sec-inicio">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#" data-page="sec-motores">Motores</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#" data-page="sec-comparativa">Comparativa</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#" data-page="sec-galeria">Galería</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#" data-page="sec-contacto">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="sec-inicio" class="view-section">
+            <div id="hero-carousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active" style="background-image: url('https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1920');">
+                        <div class="carousel-caption">
+                            <h2>Unreal Engine 5</h2>
+                            <p>El motor gráfico más potente para gráficos fotorrealistas y experiencias de próxima generación.</p>
+                            <button class="btn btn-primary internal-link" data-page="sec-motores">Descubrir Más</button>
+                        </div>
+                    </div>
+                    <div class="carousel-item" style="background-image: url('https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=1920');">
+                        <div class="carousel-caption">
+                            <h2>Unity Engine</h2>
+                            <p>La herramienta líder mundial para el desarrollo multiplataforma y juegos móviles/indie.</p>
+                            <button class="btn btn-primary internal-link" data-page="sec-motores">Ver Características</button>
+                        </div>
+                    </div>
+                    <div class="carousel-item" style="background-image: url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=1920');">
+                        <div class="carousel-caption">
+                            <h2>Godot Engine</h2>
+                            <p>El motor de código abierto definitivo, ligero, potente y completamente libre de regalías.</p>
+                            <button class="btn btn-primary internal-link" data-page="sec-motores">Explorar Solución</button>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#hero-carousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#hero-carousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+
+            <div class="container my-5 py-4">
+                <div class="row align-items-center">
+                    <div class="col-md-6 mb-4">
+                        <h2 class="fw-bold text-light mb-3">Transformamos Ideas en Realidades Digitales</h2>
+                        <p class="custom-text-light lead">En GameEngines Corp asesoramos e integramos ecosistemas de desarrollo interactivo a medida. Evaluamos la arquitectura técnica de tus proyectos utilizando herramientas estandarizadas de vanguardia para garantizar un rendimiento óptimo.</p>
+                        
+                        <div class="p-3 bg-card-dark rounded mt-4">
+                            <h5 class="text-primary"><i class="fa-solid fa-microchip me-2"></i>Optimización de Hardware</h5>
+                            <p class="custom-text-light mb-0">Llevamos los pipelines de renderizado al límite de la eficiencia técnica en consolas y PC.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 text-center">
+                        <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?q=80&w=600" alt="Consultoría" class="img-fluid rounded border border-secondary shadow">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sec-motores" class="view-section d-none container my-5">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-light">Tecnologías de Vanguardia</h2>
+                <p class="custom-text-light">Analizamos los 3 pilares del desarrollo de software de entretenimiento interactivo moderno.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 bg-card-dark text-white border-secondary">
+                        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=400" class="card-img-top" alt="Unreal">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-primary">Unreal Engine 5</h5>
+                            <p class="card-text custom-text-light flex-grow-1">Ofrece herramientas de iluminación global en tiempo real (Lumen) y geometría virtualizada (Nanite) revolucionarias.</p>
+                            <button class="btn btn-outline-primary mt-3 open-modal" data-engine="unreal">Ver Detalles</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 bg-card-dark text-white border-secondary">
+                        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=400" class="card-img-top" alt="Unity">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-primary">Unity</h5>
+                            <p class="card-text custom-text-light flex-grow-1">Su arquitectura modular y el potente lenguaje de script C# lo convierten en el estándar absoluto para proyectos móviles e independientes.</p>
+                            <button class="btn btn-outline-primary mt-3 open-modal" data-engine="unity">Ver Detalles</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 bg-card-dark text-white border-secondary">
+                        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=400" class="card-img-top" alt="Godot">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-primary">Godot Engine</h5>
+                            <p class="card-text custom-text-light flex-grow-1">La alternativa Open Source comunitaria más robusta. Excelente flujo de trabajo basado en nodos y soporte nativo completo.</p>
+                            <button class="btn btn-outline-primary mt-3 open-modal" data-engine="godot">Ver Detalles</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sec-comparativa" class="view-section d-none container my-5">
+            <div class="mb-4">
+                <h2 class="fw-bold text-light">Control de Métricas Técnicas</h2>
+                <p class="custom-text-light">Manipulación de datos estructurados del lado del cliente.</p>
+            </div>
+            
+            <div class="row mb-4 g-3">
+                <div class="col-md-6">
+                    <input type="text" id="tableSearch" class="form-control bg-dark text-white border-secondary" placeholder="Buscar por motor o lenguaje...">
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <button class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#formCollapse">
+                        <i class="fa-solid fa-plus me-2"></i>Añadir Registro
+                    </button>
+                </div>
+            </div>
+
+            <div class="collapse mb-4" id="formCollapse">
+                <div class="card card-body bg-card-dark border-secondary text-white">
+                    <h5 class="mb-3">Nuevo Registro de Motor</h5>
+                    <form id="addEngineForm" class="row g-3">
+                        <div class="col-md-3">
+                            <input type="text" id="formName" class="form-control bg-dark text-white border-secondary" placeholder="Nombre" required>
+                        </div>
+                        <div class="col-md-3">
+                            <input type="text" id="formLang" class="form-control bg-dark text-white border-secondary" placeholder="Lenguaje" required>
+                        </div>
+                        <div class="col-md-3">
+                            <input type="text" id="formLicense" class="form-control bg-dark text-white border-secondary" placeholder="Licencia" required>
+                        </div>
+                        <div class="col-md-3">
+                            <button type="submit" class="btn btn-success w-100">Guardar en Tabla</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-dark table-bordered align-middle">
+                    <thead>
+                        <tr class="table-primary text-dark">
+                            <th>Ecosistema</th>
+                            <th>Lenguaje Principal</th>
+                            <th>Tipo de Licencia</th>
+                            <th>Rendimiento</th>
+                            <th class="text-center">Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="sec-galeria" class="view-section d-none container my-5">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-light">Galería de Entornos Renderizados</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4 col-sm-6">
+                    <div class="gallery-box rounded overflow-hidden position-relative border border-secondary">
+                        <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?q=80&w=600" class="w-100 gallery-img" alt="Render 1">
+                        <div class="gallery-info text-center p-2 bg-dark text-white">Trazado de Rayos (RTX)</div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="gallery-box rounded overflow-hidden position-relative border border-secondary">
+                        <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?q=80&w=600" class="w-100 gallery-img" alt="Render 2">
+                        <div class="gallery-info text-center p-2 bg-dark text-white">Entornos Abiertos 3D</div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-12">
+                    <div class="gallery-box rounded overflow-hidden position-relative border border-secondary">
+                        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=600" class="w-100 gallery-img" alt="Render 3">
+                        <div class="gallery-info text-center p-2 bg-dark text-white">Física de Fluidos Compleja</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sec-contacto" class="view-section d-none container my-5">
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div class="card bg-card-dark border-secondary p-4 text-white">
+                        <h3 class="text-center mb-4 text-primary">Solicitud de Auditoría</h3>
+                        <div id="formAlert" class="alert d-none"></div>
+                        
+                        <form id="contactForm">
+                            <div class="mb-3">
+                                <label class="form-label">Nombre Completo</label>
+                                <input type="text" class="form-control bg-dark text-white border-secondary" id="contactName">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Correo Electrónico</label>
+                                <input type="text" class="form-control bg-dark text-white border-secondary" id="contactEmail">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Ecosistema de Interés</label>
+                                <select class="form-select bg-dark text-white border-secondary" id="contactEngine">
+                                    <option value="">Selecciona una opción...</option>
+                                    <option value="unreal">Unreal Engine 5</option>
+                                    <option value="unity">Unity Ecosistema</option>
+                                    <option value="godot">Godot OpenSource</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Descripción del Alcance</label>
+                                <textarea class="form-control bg-dark text-white border-secondary" id="contactMessage" rows="4"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Enviar Formulario</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div class="modal fade" id="infoModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content bg-dark text-white border-secondary">
+                <div class="modal-header">
+                    <h5 class="modal-title text-primary" id="modalTitle">Detalle</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body" id="modalBody">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-center text-muted py-3 mt-5 border-top border-secondary">
+        <p class="mb-0 footer-text">&copy; 2026 GameEngines Corp.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
